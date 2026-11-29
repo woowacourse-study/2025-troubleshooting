@@ -153,6 +153,7 @@
 | [**23주차** (2026.9.05)](#week-23) | • 인덱스 Dive Deep (👤 젠슨)<br>• Spring MVC에서 RestClient → WebClient 전환으로 TPS 94배 향상하기 (👤 메이)<br>• DB Recovery (👤 새로이) |
 | [**24주차** (2026.9.19)](#week-24) | • JOIN DIVE DEEP (👤 젠슨) |
 | [**25주차** (2026.10.17)](#week-25) | • JFR 분석으로 EC2 CPU 스로틀링 해소하기 (👤 메이) |
+| [**26주차** (2026.11.07)](#week-26) | • 신입 개발자가 가져야 할 자세 (👤 모코) |
 
 
 <br>
@@ -1194,6 +1195,35 @@
     <td align="center">
       <a href="https://github.com/woowacourse-study/2025-troubleshooting/blob/main/25_25%EC%A3%BC%EC%B0%A8/%5B%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%5DJFR_%EB%B6%84%EC%84%9D%EC%9C%BC%EB%A1%9C_EC2_CPU_%EC%8A%A4%EB%A1%9C%ED%8B%80%EB%A7%81_%ED%95%B4%EC%86%8C%ED%95%98%EA%B8%B0(%EB%A9%94%EC%9D%B4).pdf">[📚 JFR 분석으로 EC2 CPU 스로틀링 해소하기]</a><br>
       <a href="https://youtu.be/IL41c_hstO8?si=FObxSREl-74sy63f">[🎥 25주차 발표 영상 - 메이]</a>
+    </td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+
+---
+
+<br/>
+<a id="week-26"></a>
+
+## **26주차** ( 2026년 11월 7일 )
+
+> | 신입 개발자가 가져야 할 자세 |
+> | :-: |
+> | 모코 |
+
+### 💎 발표자료
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github.com/woowacourse-study/2025-troubleshooting/raw/main/.automation/thumbnails/w26_%EB%AA%A8%EC%BD%94.png" width="100%">
+    </td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/woowacourse-study/2025-troubleshooting/blob/main/26_26%EC%A3%BC%EC%B0%A8/%5B%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%5D%EC%8B%A0%EC%9E%85_%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80_%EA%B0%80%EC%A0%B8%EC%95%BC_%ED%95%A0_%EC%9E%90%EC%84%B8(%EB%AA%A8%EC%BD%94).pdf">[📚 신입 개발자가 가져야 할 자세]</a><br>
+      <a href="https://youtu.be/wT1MFxuuchs?si=UDBhmL7DqYqulV4N">[🎥 26주차 발표 영상 - 모코]</a>
     </td>
     <td>&nbsp;</td>
   </tr>
