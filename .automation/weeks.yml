@@ -417,3 +417,8 @@ weeks:
     pdf: 26_26주차/[발표자료]신입_개발자가_가져야_할_자세(모코).pdf
     thumbnail: .automation/thumbnails/w26_모코.png
     youtube: https://youtu.be/wT1MFxuuchs?si=UDBhmL7DqYqulV4N
+  - title: RDS 쓰면서  이 지표 모르면  언젠가 터집니다
+    presenter: 새로이
+    pdf: 26_26주차/[발표자료]RDS_쓰면서_이_지표_모르면_언젠가_터집니다(새로이).pdf
+    thumbnail: .automation/thumbnails/w26_새로이.png
+    youtube: null

@@ -153,7 +153,7 @@
 | [**23주차** (2026.9.05)](#week-23) | • 인덱스 Dive Deep (👤 젠슨)<br>• Spring MVC에서 RestClient → WebClient 전환으로 TPS 94배 향상하기 (👤 메이)<br>• DB Recovery (👤 새로이) |
 | [**24주차** (2026.9.19)](#week-24) | • JOIN DIVE DEEP (👤 젠슨) |
 | [**25주차** (2026.10.17)](#week-25) | • JFR 분석으로 EC2 CPU 스로틀링 해소하기 (👤 메이) |
-| [**26주차** (2026.11.07)](#week-26) | • 신입 개발자가 가져야 할 자세 (👤 모코) |
+| [**26주차** (2026.11.07)](#week-26) | • 신입 개발자가 가져야 할 자세 (👤 모코)<br>• RDS 쓰면서  이 지표 모르면  언젠가 터집니다 (👤 새로이) |
 
 
 <br>
@@ -1207,9 +1207,9 @@
 
 ## **26주차** ( 2026년 11월 7일 )
 
-> | 신입 개발자가 가져야 할 자세 |
-> | :-: |
-> | 모코 |
+> | 신입 개발자가 가져야 할 자세 | RDS 쓰면서  이 지표 모르면  언젠가 터집니다 |
+> | :-: | :-: |
+> | 모코 | 새로이 |
 
 ### 💎 발표자료
 
@@ -1218,14 +1218,18 @@
     <td width="50%" align="center">
       <img src="https://github.com/woowacourse-study/2025-troubleshooting/raw/main/.automation/thumbnails/w26_%EB%AA%A8%EC%BD%94.png" width="100%">
     </td>
-    <td>&nbsp;</td>
+    <td width="50%" align="center">
+      <img src="https://github.com/woowacourse-study/2025-troubleshooting/raw/main/.automation/thumbnails/w26_%EC%83%88%EB%A1%9C%EC%9D%B4.png" width="100%">
+    </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/woowacourse-study/2025-troubleshooting/blob/main/26_26%EC%A3%BC%EC%B0%A8/%5B%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%5D%EC%8B%A0%EC%9E%85_%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80_%EA%B0%80%EC%A0%B8%EC%95%BC_%ED%95%A0_%EC%9E%90%EC%84%B8(%EB%AA%A8%EC%BD%94).pdf">[📚 신입 개발자가 가져야 할 자세]</a><br>
       <a href="https://youtu.be/wT1MFxuuchs?si=UDBhmL7DqYqulV4N">[🎥 26주차 발표 영상 - 모코]</a>
     </td>
-    <td>&nbsp;</td>
+    <td align="center">
+      <a href="https://github.com/woowacourse-study/2025-troubleshooting/blob/main/26_26%EC%A3%BC%EC%B0%A8/%5B%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%5DRDS_%EC%93%B0%EB%A9%B4%EC%84%9C_%EC%9D%B4_%EC%A7%80%ED%91%9C_%EB%AA%A8%EB%A5%B4%EB%A9%B4_%EC%96%B8%EC%A0%A0%EA%B0%80_%ED%84%B0%EC%A7%91%EB%8B%88%EB%8B%A4(%EC%83%88%EB%A1%9C%EC%9D%B4).pdf">[📚 RDS 쓰면서  이 지표 모르면  언젠가 터집니다]</a><br>
+    </td>
   </tr>
 </table>
 
