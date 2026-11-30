@@ -48,9 +48,22 @@ def parse_issue_body(body: str) -> dict[str, str]:
     return sections
 
 
+# 마크다운 링크 `[글자](주소)`. 글자 안의 이스케이프(`\[`, `\]`)와 한 단계 대괄호,
+# 괄호를 허용한다. GitHub은 첨부 파일 이름의 대괄호를 `\[ \]`로 이스케이프한다.
+MD_LINK_RE = re.compile(
+    r"\[((?:\\.|\[[^\[\]]*\]|[^\\\[\]])*)\]\((https?://[^\s)]+)\)"
+)
+
+
 def extract_pdf_url(text: str) -> str | None:
-    m = re.search(r"\[([^\]]+\.pdf)\]\((https?://[^\)]+)\)", text, re.IGNORECASE)
-    return m.group(2) if m else None
+    """본문에서 링크 글자나 주소가 `.pdf`로 끝나는 첫 마크다운 링크의 주소."""
+    for m in MD_LINK_RE.finditer(text):
+        label = re.sub(r"\\(.)", r"\1", m.group(1)).strip()
+        url = m.group(2)
+        path = url.split("?", 1)[0].split("#", 1)[0]
+        if label.lower().endswith(".pdf") or path.lower().endswith(".pdf"):
+            return url
+    return None
 
 
 def build_filename(title: str, presenter: str) -> str:
